@@ -15,6 +15,18 @@
 <a href="https://packagist.org/packages/tenqz/ollama"><img src="https://img.shields.io/packagist/l/tenqz/ollama" alt="License"></a>
 </p>
 
+## Try it in the terminal
+
+With Ollama running locally, generate the PHP autoloader from the project root and pull the model once.
+
+```bash
+composer dump-autoload --no-dev
+ollama pull deepseek-r1:1.5b
+php examples/generate.php --model=deepseek-r1:1.5b --brief --prompt="Capital of France? One word."
+```
+
+![The PHP client asks a local Ollama model for the capital of France and prints its answer](docs/assets/demo.gif)
+
 ## About
 
 Ollama PHP Client Library is a robust, well-designed PHP client for interacting with the Ollama API. This library allows PHP developers to easily integrate large language models (LLMs) into their applications using the Ollama server.
