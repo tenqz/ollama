@@ -222,3 +222,7 @@ composer check
 ## License
 
 The MIT License (MIT). Please see [License File](LICENSE) for more information.
+
+## Author
+
+[Oleg Patsay](https://opatsay.com/) · [opatsay@gmail.com](mailto:opatsay@gmail.com)
